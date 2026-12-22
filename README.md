@@ -1,6 +1,6 @@
 # Neo Chang（張宸奕）
 
-[![認識我](https://img.shields.io/badge/認識我-neooo75.github.io-bf5530?style=for-the-badge)](https://neooo75.github.io/)
+<a href="https://neooo75.github.io/"><img src="https://neooo75.github.io/assets/readme-button.png" alt="認識張宸奕 Neo Chang" width="253"></a>
 
 Vue frontend engineer since June 2025. If I have to do something twice, I automate it.
 
