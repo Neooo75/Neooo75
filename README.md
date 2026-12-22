@@ -14,6 +14,5 @@ I like turning real daily workflows into working systems — from scheduled mark
 
 ## Featured work
 
-- **Portfolio** — Vue 3 + Vite + TypeScript portfolio site with a black-and-white design system.
 - **GolfClip** *(private)* — Swift app using on-device Vision pose detection, MVVM architecture and protocol-based layering.
-- **Market-data bots** *(private)* — scheduled reporting and alerting systems integrating multiple APIs, with state management, deduplication and backtesting/evaluation logic. A public AI-assistant showcase built on this experience is in progress.
+- **Market-data bots** *(private)* — scheduled reporting and alerting systems integrating multiple APIs, with state management, deduplication and backtesting/evaluation logic.
