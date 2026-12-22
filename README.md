@@ -1,5 +1,7 @@
 # Neo Chang（張宸奕）
 
+[![認識我](https://img.shields.io/badge/認識我-neooo75.github.io-bf5530?style=for-the-badge)](https://neooo75.github.io/)
+
 Vue frontend engineer with 2 years of experience, building toward AI application engineering / Forward Deployed Engineering.
 
 I like turning real daily workflows into working systems — from scheduled market-data bots with multi-API integration, state management and alerting, to on-device computer-vision experiments.
